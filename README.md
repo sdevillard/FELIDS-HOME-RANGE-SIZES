@@ -160,3 +160,5 @@ Reference list can be extracted from the following columns :
 
 For data preparation code (assembling and filtering) feel free to contact the corresponding author.
 
+How to cite this material: 10.5281/zenodo.18315113
+
